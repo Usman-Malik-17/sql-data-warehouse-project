@@ -230,7 +230,7 @@ BEGIN
             cat,
             subcat,
             maintenance
-        FROM silver.erp_px_cat_giv12;
+        FROM bronze.erp_px_cat_giv12;
         SET @end_time = GETDATE();
         PRINT '>> Load Duration: ' + CAST(DATEDIFF(SECOND, @start_time, @end_time) AS NVARCHAR) + ' seconds';
         PRINT '>> -------------';
